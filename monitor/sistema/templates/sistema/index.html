@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Monitor del Sistema</title>
+
+<style>
+
+body{
+font-family: Arial;
+background:#f4f4f4;
+text-align:center;
+}
+
+.card{
+background:white;
+padding:20px;
+margin:20px;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+display:inline-block;
+width:250px;
+}
+
+button{
+padding:10px;
+font-size:16px;
+}
+
+</style>
+
+</head>
+
+<body>
+<h1>Josue David Mora</h1>
+<h1>Monitor del Sistema</h1>
+
+<div class="card">
+<h3>CPU</h3>
+<p>{{ cpu }} %</p>
+</div>
+
+<div class="card">
+<h3>Memoria RAM</h3>
+<p>Total: {{ ram_total }} GB</p>
+<p>Usada: {{ ram_usada }} GB</p>
+<p>{{ ram_porcentaje }} %</p>
+</div>
+
+<div class="card">
+<h3>Disco</h3>
+<p>Total: {{ disco_total }} GB</p>
+<p>Usado: {{ disco_usado }} GB</p>
+<p>Libre: {{ disco_libre }} GB</p>
+</div>
+
+<div class="card">
+<h3>Sistema</h3>
+<p>{{ sistema }}</p>
+<p>Núcleos: {{ nucleos }}</p>
+</div>
+
+<br>
+
+<button onclick="location.reload()">Actualizar</button>
+
+<script>
+setTimeout(function(){
+location.reload();
+},5000)
+</script>
+
+</body>
+</html>
